@@ -1,6 +1,10 @@
 # h4forge-releases
 H4Forge: mod and random map generator for Heroes of Might and Magic IV - downloads
 
-> **Мод не совместим с другими модами, в частности с HD-модом.** Ставьте его на игру без других модов.
+> **Ставьте мод только на чистую игру с дополнением «Вихри войны» (Winds of War), без других модов.**
 >
-> **The mod is not compatible with other mods, the HD mod in particular.** Install it on a game without other mods.
+> **С HD-модом H4Forge не работает: уберите его или возьмите чистую копию игры.**
+>
+> **Install the mod only on a clean game with the Winds of War expansion, without other mods.**
+>
+> **H4Forge does not work with the HD mod: remove it or take a clean copy of the game.**
